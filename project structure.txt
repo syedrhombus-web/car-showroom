@@ -1,0 +1,49 @@
+/car-showroom
+│
+├── /backend                    <-- SERVER SIDE
+│   ├── /models                 <-- Database Schemas
+│   │   ├── Admin.js            (Admin credentials)
+│   │   ├── Car.js              (Vehicle inventory)
+│   │   ├── Inquiry.js          (Customer messages)
+│   │   └── User.js             (Regular user profiles/wishlists)
+│   │
+│   ├── /routes                 <-- API Endpoints
+│   │   ├── admin.js            (Admin settings/password change)
+│   │   ├── auth.js             (Unified Login logic for Admin/User)
+│   │   ├── cars.js             (CRUD for cars + CSV Import)
+│   │   ├── inquiries.js        (Message handling with Image population)
+│   │   └── user.js             (Signup, profile, wishlist logic)
+│   │
+│   ├── /uploads                <-- Image Storage
+│   │   └── /cars               <-- IMPORTANT: Paste your images here (e.g., Audi_1000.jpg)
+│   │
+│   ├── .env                    (Environment variables like MONGO_URI)
+│   ├── package.json            (Backend dependencies: express, mongoose, etc.)
+│   └── server.js               (Main server entry point)
+│
+├── /public                     <-- VITE PUBLIC ASSETS
+│   └── vite.svg
+│
+├── /src                        <-- CLIENT SIDE (React)
+│   ├── /components
+│   │   ├── Footer.jsx          (The new dark-theme footer)
+│   │   └── Navigation.jsx      (Smart Navbar: Admin vs User vs Guest view)
+│   │
+│   ├── /data
+│   │   └── car_dataset.csv   
+│   │
+│   ├── /pages
+│   │   ├── AdminDashboard.jsx  (Inventory, CSV, Settings, Inquiries tabs)
+│   │   ├── CarDetails.jsx      (Single car view + Inquiry Form)
+│   │   ├── Home.jsx            (Showroom with Smart Search & Pagination)
+│   │   ├── Login.jsx           (Unified Login page for Everyone)
+│   │   ├── UserProfile.jsx     (User Dashboard + Wishlist)
+│   │   └── UserSignup.jsx      (Registration page)
+│   │
+│   ├── App.jsx                 (Routing setup)
+│   ├── index.css               (Global Glassmorphism styles)
+│   └── main.jsx                (React entry point)
+│
+├── index.html                  (Main HTML file)
+├── package.json                (Frontend dependencies: react, bootstrap, axios)
+└── vite.config.js              (Vite configuration)

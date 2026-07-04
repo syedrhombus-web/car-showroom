@@ -1,0 +1,8 @@
+first of all you need to make sure that mongoos service is running on your windows. to check or run, search services in windows search and in services search for mongodb service, run it if not
+then you need to open mongodb compass, create a databe if not. then hover over database and click connect. the database will be connected.
+then come in backend folder in the project, tap on the directory path where the folders are shown i.e c:/dell/user etc. erase the path and just type cmd there. it will open a cmd prompt.
+type node server.js in the cmd and hit enter. 
+don't close this cmd.
+now go back in the main folder where all folders are like public, src, backend etc, then open cmd in here just like above and type npm run dev
+paste the link that appears in the cmd in the browser.
+note that there will be 2 cmd running, one for backend server in the backend folder and one in the main folder. 
